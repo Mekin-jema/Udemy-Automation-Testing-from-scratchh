@@ -1,0 +1,1 @@
+when we the command npx playright is written in the terminal , it means just find the payt in the module that contain the playwright folder and  open the playwright config file run the test
